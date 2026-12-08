@@ -1,0 +1,12 @@
+# Settings, the access token, saved articles and the note queue live on the
+# device (koreader/settings/arena-readings); none of it belongs here.
+arena.json
+queue.json
+index.json
+arena-readings/
+*.part
+# Test sandboxes and harness output
+sandbox*/
+out/
+._*
+.DS_Store
