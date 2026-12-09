@@ -13,7 +13,7 @@ It needs KOReader only. It was built and tested on v2026.07.1, on one Kobo Libra
 
 ## Screenshots
 
-*From KOReader's desktop build at the Kobo Libra Colour's screen size, with made-up data.*
+*From KOReader's desktop build at the Kobo Libra Colour's screen size, showing the author's own Are.na reading list. The highlight was made in the desktop build.*
 
 | The reading list | Started tab | Article menu |
 |---|---|---|
